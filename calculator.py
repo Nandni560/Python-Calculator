@@ -11,7 +11,7 @@ while True:
         Number1 = float(input("Enter your first number: "))
         Number2 = float(input("Enter your second number: "))
 
-        Operator = input("Choose your operation (+,-,%,*,/,//,**): ")
+        Operator = input("Choose your operation (+,-,%,*,/,//,**,P,s,r): ")
 
         Valid = False
         if Operator == "+":
@@ -57,6 +57,10 @@ while True:
         elif Operator == "**":
             Result = Number1 ** Number2
             print("Result:",Result)
+            Valid = True
+        elif Operator == "p":
+            Result = Number1 * Number2 / 100 
+            print("Result:", Result)
             Valid = True
         else:
             print("Error")
